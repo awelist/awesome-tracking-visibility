@@ -1,28 +1,26 @@
-# Awesome Tracking & Visibility [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Tracking & Visibility
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Container & Freight Tracking APIs](#container-freight-tracking-apis)
+- [Asset & Asset-Tracking IoT](#asset-asset-tracking-iot)
+- [Cold Chain Telemetry & Sensing](#cold-chain-telemetry-sensing)
+- [Predictive ETA & Visibility Platforms](#predictive-eta-visibility-platforms)
+  - [Open Source Engines](#open-source-engines)
+  - [Commercial Visibility Platforms](#commercial-visibility-platforms)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for real-time tracking, supply chain visibility platforms, container tracking APIs, asset tracking IoT networks, and cold chain telemetry.
 
 Real-time tracking and visibility platforms empower shippers, logistics providers, and asset owners to monitor cargo status, predict arrival times, prevent cold chain deviations, and eliminate blind spots across global supply chains. This list is intended for logistics data engineers, supply chain leads, IoT solution architects, and freight operations managers.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Container & Freight Tracking APIs](#container--freight-tracking-apis)
-- [Asset & Asset-Tracking IoT](#asset--asset-tracking-iot)
-- [Cold Chain Telemetry & Sensing](#cold-chain-telemetry--sensing)
-- [Predictive ETA & Visibility Platforms](#predictive-eta--visibility-platforms)
-  - [Open Source Engines](#open-source-engines)
-  - [Commercial Visibility Platforms](#commercial-visibility-platforms)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Container & Freight Tracking APIs
 
@@ -79,4 +77,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
